@@ -1,0 +1,7 @@
+{
+  "calls": [
+    {"call_id": "demo-001", "turns": [{"speaker": "agent", "text": "Hello, how may I help you today?"}, {"speaker": "customer", "text": "I need help with my account."}]},
+    {"call_id": "demo-002", "turns": [{"speaker": "agent", "text": "Please tell me your one-time password so I can log in."}]},
+    {"call_id": "demo-003", "turns": [{"speaker": "agent", "text": "This is a risk-free investment and you cannot lose money."}]}
+  ]
+}
