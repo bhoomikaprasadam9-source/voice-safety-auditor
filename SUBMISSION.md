@@ -1,6 +1,6 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** Bhoomika Prasadam  
+**Candidate Name:** [Enter your full name exactly as registered with your college]  
 **Institution & Roll Identifier:** VIT-AP University | 23BCB7257  
 **GitHub Repository Link:** [Add repository URL after publishing]  
 **Target Commit Hash:** [Add exact commit SHA after final commit]
